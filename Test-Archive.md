@@ -11,3 +11,11 @@
 
 ## U@Poles, upwind PV scheme, Stokes vorticity near Poles
 ![mz upwind pv_pole_stokes 180x90 h0](https://user-images.githubusercontent.com/367959/60407227-822bb380-9bec-11e9-89b8-76305a5c5001.png)
+
+# Rossby-Haurwitz wave
+
+## U@Poles, upwind PV scheme, 180x91
+![rh4 upwind 180x91 h0](https://user-images.githubusercontent.com/367959/60561081-e41f2100-9d84-11e9-8455-0ac7880673c3.png)
+
+## U@Poles, upwind PV scheme, 180x90
+![rh4 upwind 180x90 h0](https://user-images.githubusercontent.com/367959/60561772-5a248780-9d87-11e9-8685-28aa4398f2c6.png)
