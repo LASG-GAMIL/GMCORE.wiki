@@ -16,6 +16,10 @@
 - 20 days
 ![mz upwind pv_pole_stokes 180x90 h0](https://user-images.githubusercontent.com/367959/60407227-822bb380-9bec-11e9-89b8-76305a5c5001.png)
 
+## V@Poles, upwind PV scheme, 180x90
+- 20 days
+![mz v_poles upwind 180x90 h0](https://user-images.githubusercontent.com/367959/60768583-19ff3500-a0f8-11e9-8856-4819e92f6f43.png)
+
 ## TMCORE 40962 grids
 ![mz 40962 h0](https://user-images.githubusercontent.com/367959/60667392-00fa4800-9e9c-11e9-88bd-e4dfddaf06fc.png)
 
