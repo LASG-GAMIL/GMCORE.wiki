@@ -36,3 +36,11 @@
 ## V@Poles, upwind PV scheme, 180x90
 - 100 days
 ![rh4 v_pole upwind 180x90 h0](https://user-images.githubusercontent.com/367959/60769214-a82ae980-a0ff-11e9-82c5-3a3163746b78.png)
+
+# Instable zonal jet flow
+
+## V@Poles, APVM x100, 360x180
+![jz v_pole apvm100 360x180 dt2 h0](https://user-images.githubusercontent.com/367959/61181019-aeb2e700-a652-11e9-833c-32e781a0f044.png)
+
+## V@Poles, APVM x1000, 360x180
+![jz v_pole apvm1000 360x180 dt2 h0](https://user-images.githubusercontent.com/367959/61181022-bf635d00-a652-11e9-83e3-bee5550d0557.png)
